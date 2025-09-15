@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Football Fantasy League 2025</title>
+  <style>
+    /* Global styles with football field background */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url("https://images.pexels.com/photos/274506/pexels-photo-274506.jpeg") no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #ffcc00;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    form {
+      margin: 15px 0;
+    }
+
+    form input, form select, form button {
+      margin: 5px 0;
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    button {
+      background: #ffcc00;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ffaa00;
+    }
+
+    aside {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 10px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    figure img, article img {
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.7);
+    }
+
+    details {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>⚽ Football Fantasy League 2025 ⚽</h1>
+    <nav>
+      <ul>
+        <li><a href="#players">Players</a></li>
+        <li><a href="#teams">Teams</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#highlights">Highlights</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro">
+      <figure>
+        <img src="https://images.pexels.com/photos/399187/pexels-photo-399187.jpeg"
+             alt="Football stadium" width="100%" height="auto">
+        <figcaption>Welcome to the ultimate fantasy football experience!</figcaption>
+      </figure>
+      <audio controls autoplay loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+      </audio>
+    </section>
+
+    <section id="players">
+      <h2>Manage Your Players</h2>
+      <form id="playerForm">
+        <label for="playerName">Player Name:</label>
+        <input type="text" id="playerName" name="playerName" required minlength="3"><br>
+
+        <label for="playerPos">Position:</label>
+        <select id="playerPos" name="playerPos" required>
+          <option value="">--Select--</option>
+          <option value="forward">Forward</option>
+          <option value="midfielder">Midfielder</option>
+          <option value="defender">Defender</option>
+          <option value="goalkeeper">Goalkeeper</option>
+        </select><br>
+
+        <label for="rating">Rating (1-100):</label>
+        <input type="number" id="rating" name="rating" min="1" max="100" required><br>
+
+        <button type="submit">Add Player</button>
+      </form>
+
+      <aside>
+        <h3>Current Squad</h3>
+        <ul id="squadList"></ul>
+      </aside>
+    </section>
+
+    <section id="teams">
+      <h2>Create Your Team</h2>
+      <article>
+        <img src="https://images.pexels.com/photos/114296/pexels-photo-114296.jpeg"
+             alt="Team celebrating" width="100%" height="auto">
+        <details>
+          <summary>Team Building Tips</summary>
+          <p>Balance your squad with skilled defenders, strong midfielders, and goal scorers.</p>
+        </details>
+      </article>
+    </section>
+
+    <section id="register">
+      <h2>Register for the League</h2>
+      <form id="registerForm">
+        <label for="teamName">Team Name:</label>
+        <input type="text" id="teamName" name="teamName" required><br>
+
+        <label for="managerEmail">Manager Email:</label>
+        <input type="email" id="managerEmail" name="managerEmail" required><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required minlength="6"><br>
+
+        <button type="submit">Register</button>
+      </form>
+      <p>League starts on: <time datetime="2025-10-01">October 1, 2025</time></p>
+    </section>
+
+    <section id="highlights">
+      <h2>Match Highlights</h2>
+
+      <!-- Local sample video -->
+      <video controls width="100%">
+        <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4">
+      </video>
+
+      <!-- YouTube embed -->
+      <iframe width="100%" height="400"
+              src="https://www.youtube.com/embed/6S3Z5Y1QpUQ"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+      </iframe>
+
+      <progress value="70" max="100"></progress>
+      <p>70% of slots filled!</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Football Fantasy League | Built with ❤️ for football fans</p>
+  </footer>
+
+  <script>
+    // Handle adding players
+    const playerForm = document.getElementById("playerForm");
+    const squadList = document.getElementById("squadList");
+
+    playerForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = document.getElementById("playerName").value;
+      const pos = document.getElementById("playerPos").value;
+      const rating = document.getElementById("rating").value;
+
+      const li = document.createElement("li");
+      li.textContent = `${name} - ${pos} (Rating: ${rating})`;
+      squadList.appendChild(li);
+
+      playerForm.reset();
+    });
+
+    // Handle team registration
+    const registerForm = document.getElementById("registerForm");
+    registerForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+      alert("Your team has been registered successfully!");
+      registerForm.reset();
+    });
+  </script>
+</body>
+</html>
